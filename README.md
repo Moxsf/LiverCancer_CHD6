@@ -12,7 +12,7 @@ The data are available from the Gene Expression Omnibus (GEO) database under acc
 
 ## Citation
 
-Min Zhang, *et al*. Tumor-intrinsic CHD6 drives a pathogenic vascular-immune cascade to limit therapeutic efficacy in hepatocellular carcinoma. (2026)
+Min Zhang, Xutong Fan, *et al*. Tumor-intrinsic CHD6 drives a pathogenic vascular-immune cascade to limit therapeutic efficacy in hepatocellular carcinoma. (2026)
 
 ## Contact
 

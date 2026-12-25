@@ -51,3 +51,5 @@ TOTAL_READS=$(samtools view -c ${path_root}/02_ATACrun/alignment/${SampleID}.sor
 FRiP=$(awk "BEGIN {printf \"%.4f\", $READS_IN_PEAKS / $TOTAL_READS}")
 
 echo $FRiP > ${path_root}/02_ATACrun/logINFO/${SampleID}_FRiP.log
+
+
